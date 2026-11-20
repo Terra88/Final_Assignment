@@ -36,7 +36,7 @@ impl Player {
         }
     }
 
-    pub fn total_damage(&self) - u32 {
+    pub fn total_damage(&self) -> u32 {
         let weapon_bonus: u32 = self
             .inventory
             .iter()

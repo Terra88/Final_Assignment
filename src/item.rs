@@ -15,7 +15,7 @@ pub struct Item {
 }
 
 impl Item {
-    pub fn new(name: &str, description: &str, kind: ItemKind) - Self {
+    pub fn new(name: &str, description: &str, kind: ItemKind) -> Self {
         Self {
             name: name.to_string(),
             description: description.to_string(),

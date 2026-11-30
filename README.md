@@ -10,7 +10,7 @@ A turn-based terminal dungeon crawler written in Rust, Descend into a cursed man
 
 - **Tactical Turn-Based Combat:** Face Skeletons, a Ghoul, and the Vampire boss using `smite` (full damage), `cry` (50% damage and `-15` Stress), `guard` (halves incoming damage for 1 turn), or mid-combat item usage (at the cost of an enemy retaliation).
 
-- **Progression & Keys:** Find weapons like the *Templar Greatsword* (`+8 DMG`) to boost attack power and locate the *Crimson Key* to unlock the final sanctum.
+- **Progression & Keys:** Find weapons to boost attack power and locate the *Crimson Key* to unlock the final sanctum.
 
 ## Project Structure
 

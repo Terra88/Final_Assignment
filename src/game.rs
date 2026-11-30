@@ -46,7 +46,11 @@ impl Game {
                 "You abandon the manor to the encroaching darkness.".to_string()
             }
             Command::Help => String::new(),
-            Command::Look => "You survey the shadows around you.".to_string(),
+            Command::Look => {
+                let room = self.world.current_room_mut();
+                room.searched = true;
+                room.look_detail.clone()
+            }
             Command::Move(dir) => self.handle_move(dir),
             Command::Take(item_name) => self.handle_take(&item_name),
             Command::Use(item_name) => self.handle_use(&item_name),
@@ -100,6 +104,10 @@ impl Game {
         }
 
         let room = self.world.current_room_mut();
+        if !room.searched {
+            return "You haven't searched this area yet. Try 'look' first.".to_string();
+        }
+
         let pos = room
             .items
             .iter()

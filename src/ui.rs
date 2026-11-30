@@ -16,6 +16,11 @@ pub enum Command {
     Quit,
 }
 
+pub fn clear_screen() {
+    print!("\x1B[2J\x1B[3J\x1B[1;1H");
+    let _ = io::stdout().flush();
+}
+
 pub fn read_command() -> Result<Command, String> {
     print!("\n> ");
     io::stdout().flush().map_err(|e| e.to_string())?;
@@ -76,10 +81,11 @@ pub fn parse_command(raw: &str) -> Result<Command, String> {
 }
 
 pub fn render_status(game: &Game) {
+    clear_screen();
     let room = game.world.current_room();
     let p = &game.player;
-
-    println!("\n============================================================");
+    println!("=== DARKEST CRYPT ===");
+    println!("============================================================\n");
     println!(
         "LOCATION: {} | TORCH: {}/100{}",
         room.name,
@@ -109,22 +115,22 @@ pub fn render_status(game: &Game) {
         let names: Vec<&str> = p.inventory.iter().map(|i| i.name.as_str()).collect();
         println!("INVENTORY: {}", names.join(", "));
     }
-    println!("------------------------------------------------------------");
+    println!("\n------------------------------------------------------------\nStory:");
     println!("{}", room.description);
 
     // Exits
     let mut exit_names: Vec<&str> = room.exits.keys().map(|d| d.label()).collect();
     exit_names.sort_unstable();
-    println!("Exits: {}", exit_names.join(", "));
+    println!("\nExits: {}\n", exit_names.join(", "));
 
     // Items on ground
-    if !room.items.is_empty() {
+    if room.searched && !room.items.is_empty() {
         let item_list: Vec<String> = room
             .items
             .iter()
             .map(|i| format!("{} ({})", i.name, i.description))
             .collect();
-        println!("Items here: {}", item_list.join("; "));
+        println!("Items here: {}\n", item_list.join("; "));
     }
 
     // Monster presence
@@ -134,17 +140,18 @@ pub fn render_status(game: &Game) {
                 "HOSTILE: {} [HP: {}/{} | ATK: {} | STRESS: +{}]",
                 m.name, m.hp, m.max_hp, m.attack, m.stress_attack
             );
-            println!("Combat actions: smite | cry | guard | use <item>");
+            println!("\nCOMBAT ACTIONS: smite | cry | guard | use <item>");
         } else {
             println!("The slain remains of {} lie on the stone floor.", m.name);
         }
     }
-    println!("============================================================");
+    println!("\n============================================================");
 }
 
 pub fn print_help() {
     println!(
-        "Commands:\n  \
+        "\nCommands:\n  \
+         help (or ?)                             - Show list of Commands\n  \
          go <north|south|east|west> (or n/s/e/w) - Move to an adjacent room\n  \
          look                                    - Inspect the current room\n  \
          take <item>                             - Pick up an item\n  \

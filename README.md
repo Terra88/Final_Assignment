@@ -28,6 +28,7 @@ Tactical Turn-Based Combat:<br>
  === DARKEST CRYPT ===<br>
 Descend into the ruins, survive the encroaching darkness, and slay the Crimson Count.<br>
 Commands:<br>
+  help                                    - Show Commands ingame<br>
   go <north|south|east|west> (or n/s/e/w) - Move to an adjacent room<br>
   look                                    - Inspect the current room<br>
   take <item>                             - Pick up an item<br>
@@ -36,3 +37,4 @@ Commands:<br>
   cry                                     - Inspiring Cry: 50% damage + reduces Stress by 15<br>
   guard                                   - Halve incoming damage for 1 turn<br>
   quit                                    - Abandon the expedition<br>
+

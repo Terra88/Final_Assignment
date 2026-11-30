@@ -1,3 +1,5 @@
+// Made By: Terra88(Tero.H)
+// MIT Licence
 mod combat;
 mod game;
 mod item;

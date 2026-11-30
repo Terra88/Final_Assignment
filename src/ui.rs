@@ -1,3 +1,5 @@
+// Made By: Terra88(Tero.H)
+// MIT Licence
 use std::io::{self, Write};
 use crate::combat::CombatAction;
 use crate::game::Game;

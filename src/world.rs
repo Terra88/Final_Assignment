@@ -1,3 +1,5 @@
+// Made By: Terra88(Tero.H)
+// MIT Licence
 use std::collections::HashMap;
 use crate::item::{Item, ItemKind};
 use crate::monster::Monster;

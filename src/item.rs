@@ -1,3 +1,5 @@
+// Made By: Terra88(Tero.H)
+// MIT Licence
 #[derive(Debug, Clone)]
 pub enum ItemKind {
     Weapon { bonus_dmg: u32},

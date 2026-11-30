@@ -1,3 +1,5 @@
+// Made By: Terra88(Tero.H)
+// MIT Licence
 #[derive(Debug, Clone, PartialEq)]
 pub enum MonsterKind {
     Skeleton, //monster

@@ -1,3 +1,5 @@
+// Made By: Terra88(Tero.H)
+// MIT Licence
 use crate::monster::{Monster, MonsterKind};
 use crate::player::Player;
 

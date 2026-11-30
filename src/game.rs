@@ -1,3 +1,5 @@
+// Made By: Terra88(Tero.H)
+// MIT Licence
 use crate::combat::{execute_combat_turn, CombatAction};
 use crate::item::ItemKind;
 use crate::monster::MonsterKind;

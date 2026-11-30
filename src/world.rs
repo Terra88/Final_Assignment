@@ -66,8 +66,8 @@ impl World {
                 exits: courtyard_exits,
                 items: vec![Item::new(
                     "Bandage",
-                    "Stops bleeding, restoring 25 HP.",
-                    ItemKind::Bandage { heal: 25 },
+                    "Stops bleeding, restoring 35 HP.",
+                    ItemKind::Bandage { heal: 35 },
                 )],
                 monster: None,
                 locked_by: None,
@@ -143,8 +143,8 @@ impl World {
                     ),
                     Item::new(
                         "Bandage",
-                        "Stops bleeding, restoring 25HP.",
-                        ItemKind::Bandage { heal: 25 },
+                        "Stops bleeding, restoring 35HP.",
+                        ItemKind::Bandage { heal: 35 },
                     )
                 ],
                 monster: Some(Monster::new_ghoul()),

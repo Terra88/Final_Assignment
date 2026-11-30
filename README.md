@@ -1,2 +1,36 @@
 # Final_Assignment
-dungeon_crawler
+ === DARKEST CRYPT ===
+   dungeon_crawler
+
+
+Gameplay & Mechanics
+
+Three Interlocking Meters:
+
+HP (100 max): Reaching 0 HP results in death.
+
+Stress (300 max): Reaching 100 Stress triggers an Affliction, increasing all incoming damage by +25%. Reaching 300 Stress causes an instant Heart Attack (game over).
+
+Torchlight (100 max): Moving between rooms drains 15 Torchlight. Below 50   Torchlight, enemies deal +25% damage and movement increases Stress. At 0 Torchlight (pitch black), Stress penalties escalate rapidly.
+
+Tactical Turn-Based Combat:
+
+ -smite — Full weapon strike against the enemy.
+
+ -cry — Inspiring Cry: deals 50% weapon damage while reducing your Stress by 15.
+
+ -guard — Raises your shield to halve incoming physical damage for 1 turn.
+
+ -use <item> — Consume a Torch, Laudanum, or Bandage (consumes your turn in combat).
+
+ === DARKEST CRYPT ===
+Descend into the ruins, survive the encroaching darkness, and slay the Crimson Count.
+Commands:
+  go <north|south|east|west> (or n/s/e/w) - Move to an adjacent room
+  look                                    - Inspect the current room
+  take <item>                             - Pick up an item
+  use <item>                              - Use a Torch, Laudanum, or Bandage
+  smite                                   - Full weapon attack in combat
+  cry                                     - Inspiring Cry: 50% damage + reduces Stress by 15
+  guard                                   - Halve incoming damage for 1 turn
+  quit                                    - Abandon the expedition

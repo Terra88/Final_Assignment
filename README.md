@@ -14,15 +14,15 @@ A turn-based terminal dungeon crawler written in Rust, Descend into a cursed man
 
 ## Project Structure
 
-src/
-├── main.rs      # Entry point and main game loop
-├── game.rs      # Game state, command execution, movement, and win/loss evaluation
-├── ui.rs        # Terminal rendering, ANSI screen clearing, and input parsing
-├── world.rs     # Map layout, rooms, exits, torchlight tracking, and room search state
-├── player.rs    # Crusader stats, inventory, stress thresholds, and damage calculation
-├── monster.rs   # Enemy definitions (Skeleton, Ghoul, Vampire)
-├── item.rs      # Item types (Bandage, Laudanum, Torch, Weapon, Key)
-└── combat.rs    # Turn-based combat resolution and affliction multipliers
+src/ <br>
+├── main.rs      # Entry point and main game loop <br>
+├── game.rs      # Game state, command execution, movement, and win/loss evaluation <br>
+├── ui.rs        # Terminal rendering, ANSI screen clearing, and input parsing <br>
+├── world.rs     # Map layout, rooms, exits, torchlight tracking, and room search state <br>
+├── player.rs    # Crusader stats, inventory, stress thresholds, and damage calculation <br>
+├── monster.rs   # Enemy definitions (Skeleton, Ghoul, Vampire) <br>
+├── item.rs      # Item types (Bandage, Laudanum, Torch, Weapon, Key) <br>
+└── combat.rs    # Turn-based combat resolution and affliction multipliers <br>
 
 
 ## Build and run:

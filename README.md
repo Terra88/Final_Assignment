@@ -1,40 +1,43 @@
-# Final_Assignment
- === DARKEST CRYPT ===<br>
- --- dungeon_crawler ---<br>
+# Darkest Crypt
+
+A turn-based terminal dungeon crawler written in Rust, Descend into a cursed manor as a Crusader, manage your dwindling torchlight and rising stress, scavenge rooms for supplies, and slay the Crimson Count before darkness or madness claims you.
+
+## Features
+
+- **Exploration & Searching:** Rooms contain hidden details and supplies. Use `look` (`l`) to inspect your surroundings before items on the ground become visible and collectable.
+
+- **Torchlight & Stress Mechanics:** Moving between rooms drains torchlight (`-15` per move). Low torchlight (`< 50`) increases Stress (`+5`), and pitch darkness (`0`) inflicts severe Stress (`+15`). Reaching `100` Stress afflicts the Crusader (`+25%` incoming damage), while `300` Stress causes a fatal Heart Attack.
+
+- **Tactical Turn-Based Combat:** Face Skeletons, a Ghoul, and the Vampire boss using `smite` (full damage), `cry` (50% damage and `-15` Stress), `guard` (halves incoming damage for 1 turn), or mid-combat item usage (at the cost of an enemy retaliation).
+
+- **Progression & Keys:** Find weapons like the *Templar Greatsword* (`+8 DMG`) to boost attack power and locate the *Crimson Key* to unlock the final sanctum.
+
+## Project Structure
+
+src/
+├── main.rs      # Entry point and main game loop
+├── game.rs      # Game state, command execution, movement, and win/loss evaluation
+├── ui.rs        # Terminal rendering, ANSI screen clearing, and input parsing
+├── world.rs     # Map layout, rooms, exits, torchlight tracking, and room search state
+├── player.rs    # Crusader stats, inventory, stress thresholds, and damage calculation
+├── monster.rs   # Enemy definitions (Skeleton, Ghoul, Vampire)
+├── item.rs      # Item types (Bandage, Laudanum, Torch, Weapon, Key)
+└── combat.rs    # Turn-based combat resolution and affliction multipliers
 
 
-Gameplay & Mechanics<br>
+## Build and run:
+Preq: rustc and cargo
+cargo run
 
-Three Interlocking Meters:<br>
+## License
+**MIT License — Created by Terra88 (Tero.H)**
 
-HP (100 max): Reaching 0 HP results in death.<br>
+AI Usage & What I Learned
 
-Stress (300 max): Reaching 100 Stress triggers an Affliction, increasing all incoming damage by +25%. Reaching 300 Stress causes an instant Heart Attack (game over).<br>
+I used an AI assistant as an architectural mentor while designing and structuring this project. 
 
-Torchlight (100 max): Moving between rooms drains 15 Torchlight.<br>
-Below 50   Torchlight, enemies deal +25% damage and movement increases Stress.<br>
-At 0 Torchlight (pitch black), Stress penalties escalate rapidly.<br>
+Key Takeaways:
 
-Tactical Turn-Based Combat:<br>
+Designing data ownership up front—especially keeping Player and World separate rather than storing self-referential &mut Room pointers—makes Rust's borrow checker straightforward to work with.
 
- -smite — Full weapon strike against the enemy.<br>
-
- -cry — Inspiring Cry: deals 50% weapon damage while reducing your Stress by 15.<br>
-
- -guard — Raises your shield to halve incoming physical damage for 1 turn.<br>
-
- -use <item> — Consume a Torch, Laudanum, or Bandage (consumes your turn in combat).<br>
-
- === DARKEST CRYPT ===<br>
-Descend into the ruins, survive the encroaching darkness, and slay the Crimson Count.<br>
-Commands:<br>
-  help                                    - Show Commands ingame<br>
-  go <north|south|east|west> (or n/s/e/w) - Move to an adjacent room<br>
-  look                                    - Inspect the current room<br>
-  take <item>                             - Pick up an item<br>
-  use <item>                              - Use a Torch, Laudanum, or Bandage<br>
-  smite                                   - Full weapon attack in combat<br>
-  cry                                     - Inspiring Cry: 50% damage + reduces Stress by 15<br>
-  guard                                   - Halve incoming damage for 1 turn<br>
-  quit                                    - Abandon the expedition<br>
-
+Using saturating_sub for unsigned integer health/stress math and exhaustive match expressions on data-carrying enums (Command, ItemKind, GameStatus) eliminates runtime crashes on edge cases and invalid user input.

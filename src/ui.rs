@@ -117,6 +117,11 @@ pub fn render_status(game: &Game) {
     }
     println!("\n-------------------------AREA-------------------------------\nStory:");
     println!("{}", room.description);
+    if let Some(m) = &room.monster {
+        if m.is_alive() {
+            println!("{} blocks your path - you must defeat it to proceed!", m.name);
+        }
+    }
 
     // Exits
     let mut exit_names: Vec<&str> = room.exits.keys().map(|d| d.label()).collect();
@@ -136,6 +141,7 @@ pub fn render_status(game: &Game) {
     // Monster presence
     if let Some(m) = &room.monster {
         if m.is_alive() {
+            println!("\n-------------------------COMBAT-------------------------------\n");
             println!(
                 "HOSTILE: {} [HP: {}/{} | ATK: {} | STRESS: +{}]",
                 m.name, m.hp, m.max_hp, m.attack, m.stress_attack

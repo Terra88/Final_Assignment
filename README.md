@@ -23,7 +23,7 @@ Tactical Turn-Based Combat:
 
  -use <item> — Consume a Torch, Laudanum, or Bandage (consumes your turn in combat).
 
- === DARKEST CRYPT ===
+ === DARKEST CRYPT ===<br>
 Descend into the ruins, survive the encroaching darkness, and slay the Crimson Count.
 Commands:
   go <north|south|east|west> (or n/s/e/w) - Move to an adjacent room

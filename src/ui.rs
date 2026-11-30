@@ -84,8 +84,8 @@ pub fn render_status(game: &Game) {
     clear_screen();
     let room = game.world.current_room();
     let p = &game.player;
-    println!("=== DARKEST CRYPT ===");
-    println!("============================================================\n");
+    println!("\n=== DARKEST CRYPT ===\n");
+    println!("=======================CHARACTER============================\n");
     println!(
         "LOCATION: {} | TORCH: {}/100{}",
         room.name,
@@ -115,7 +115,7 @@ pub fn render_status(game: &Game) {
         let names: Vec<&str> = p.inventory.iter().map(|i| i.name.as_str()).collect();
         println!("INVENTORY: {}", names.join(", "));
     }
-    println!("\n------------------------------------------------------------\nStory:");
+    println!("\n-------------------------AREA-------------------------------\nStory:");
     println!("{}", room.description);
 
     // Exits
@@ -145,7 +145,7 @@ pub fn render_status(game: &Game) {
             println!("The slain remains of {} lie on the stone floor.", m.name);
         }
     }
-    println!("\n============================================================");
+    println!("\n======================COMMANDS(help or ?)====================");
 }
 
 pub fn print_help() {

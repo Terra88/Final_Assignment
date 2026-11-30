@@ -61,8 +61,8 @@ impl World {
             "courtyard".to_string(),
             Room {
                 name: "Ruined Courtyard".to_string(),
-                description: "Cold rain lashes the broken gargoyles at the Courtyard. The only passage is to the north through the Iron gates.\n There might be something in the area, that could help with my journey,\n before venturing forth...".to_string(),
-                look_detail: "Deep claw marks gouge the northern iron gate. Dried blood trails from the threshold into the crypt beyond.\n There are remains of a man holding Bandage".to_string(),
+                description: "Cold rain lashes the broken gargoyles at the Courtyard. The only passage is to the north through the Iron gates.\nThere might be something in the area, that could help with my journey, before venturing forth...".to_string(),
+                look_detail: "Deep claw marks gouge the northern iron gate. Dried blood trails from the threshold into the crypt beyond.\n By the gate there are remains of a man holding Bandage\n I must tread carefully..".to_string(),
                 exits: courtyard_exits,
                 items: vec![Item::new(
                     "Bandage",
@@ -86,7 +86,7 @@ impl World {
             Room {
                 name: "Bone Crypt".to_string(),
                 description: "You arrive at alcoves packed with yellowed skulls line the damp stone corridor.\n A skeleton blocks your path, you must defeat it to proceed\n".to_string(),
-                look_detail: "The central passage continues north toward a heavy crimson-stained door. Cold drafts seep from side chambers to the west and east,\n Torches light both passageways, might come in handy...".to_string(),
+                look_detail: "The central passage continues north toward a heavy crimson-stained door. Cold drafts seep from side chambers to the west and east,\n Torches light both passageways, bright light might come in handy...".to_string(),
                 exits: crypt_exits,
                 items: vec![Item::new(
                     "Torch",
@@ -106,7 +106,7 @@ impl World {
             "armory".to_string(),
             Room {
                 name: "Shattered Armory".to_string(),
-                description: "Rusted weapon racks lie overturned in the dust.\n You might find something handy here...\n".to_string(),
+                description: "Rusted weapon racks lie overturned in the dust.\nYou might find something handy here...\n".to_string(),
                 look_detail: "Most blades have rusted to dust, but an oak weapon stand in the corner holds a consecrated Templar Greatsword.".to_string(),
                 exits: armory_exits,
                 items: vec![Item::new(
@@ -127,7 +127,7 @@ impl World {
             "reliquary".to_string(),
             Room {
                 name: "Defiled Reliquary".to_string(),
-                description: "Smashed altars reek of grave-rot and stale incense.\n A Ghoul stands guarding something of importance...\n".to_string(),
+                description: "Smashed altars reek of grave-rot and stale incense.\nA Ghoul stands guarding something of importance...\n".to_string(),
                 look_detail: "Beneath a shattered stone saint, a blood-stained iron key glints beside a vial of amber Laudanum.".to_string(),
                 exits: reliquary_exits,
                 items: vec![
@@ -160,7 +160,7 @@ impl World {
             "sanctum".to_string(),
             Room {
                 name: "Crimson Sanctum".to_string(),
-                description: "A cathedral of black marble bathed in unnatural moonlight.\n A dark figure moves closer at you with fast pace!\n Crimson Count blocks your path, you must defeat it to proceed\n".to_string(),
+                description: "A cathedral of black marble bathed in unnatural moonlight.\nA dark figure moves closer at you with fast pace!\nCrimson Count blocks your path, you must defeat it to proceed\n".to_string(),
                 look_detail: "Shattered stained-glass windows cast crimson patterns across an obsidian altar. There is no escape except back south.".to_string(),
                 exits: sanctum_exits,
                 items: vec![],

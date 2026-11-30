@@ -1,6 +1,6 @@
 # Final_Assignment
  === DARKEST CRYPT ===<br>
- --- dungeon_crawler ---
+ --- dungeon_crawler ---<br>
 
 
 Gameplay & Mechanics<br>
@@ -26,7 +26,7 @@ Tactical Turn-Based Combat:<br>
  -use <item> — Consume a Torch, Laudanum, or Bandage (consumes your turn in combat).<br>
 
  === DARKEST CRYPT ===<br>
-Descend into the ruins, survive the encroaching darkness, and slay the Crimson Count.
+Descend into the ruins, survive the encroaching darkness, and slay the Crimson Count.<br>
 Commands:<br>
   go <north|south|east|west> (or n/s/e/w) - Move to an adjacent room<br>
   look                                    - Inspect the current room<br>

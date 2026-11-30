@@ -149,10 +149,18 @@ impl Game {
                 self.world.add_torch(amt);
                 (true, format!("You ignite a fresh Torch. Light restored to {}/100.", self.world.torch))
             }
-            ItemKind::Laudanum { stress_relief } => {
-                let amt = *stress_relief;
-                self.player.reduce_stress(amt);
-                (true, format!("You drink the Laudanum. Stress reduced by {}.", amt))
+            ItemKind::Laudanum { stress_relief, heal } => {
+                let relief = *stress_relief;
+                let hp_gain = *heal;
+                self.player.reduce_stress(relief);
+                self.player.heal(hp_gain);
+                (
+                    true,
+                    format!(
+                        "You drink the Laudanum. Stress reduced by {} and HP restored by {}.",
+                        relief, hp_gain
+                    ),
+                )
             }
             ItemKind::Bandage { heal } => {
                 let amt = *heal;

@@ -21,7 +21,7 @@ impl Player {
             max_hp: 100,
             stress: 0,
             max_stress: 300,
-            base_damage: 12,
+            base_damage: 13,
             guarding: false,
             inventory: vec![
                 Item::new(
@@ -31,8 +31,8 @@ impl Player {
                 ),
                 Item::new(
                     "Laudanum",
-                    "Calms the mind, reducing Stress by 35.",
-                    ItemKind::Laudanum { stress_relief: 35},
+                    "Calms the mind, reducing Stress by 35. and healing 10.",
+                    ItemKind::Laudanum { stress_relief: 35, heal: 10 },
                 ),
             ],
         }

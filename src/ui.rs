@@ -112,9 +112,27 @@ pub fn render_status(game: &Game) {
     if p.inventory.is_empty() {
         println!("INVENTORY: (empty)");
     } else {
-        let names: Vec<&str> = p.inventory.iter().map(|i| i.name.as_str()).collect();
-        println!("INVENTORY: {}", names.join(", "));
+        let mut counts: Vec<(&str, usize)> = Vec::new();
+        for item in &p.inventory {
+            if let Some(entry) = counts.iter_mut().find(|(name, _)| *name == item.name) {
+                entry.1 += 1;
+            } else {
+                counts.push((item.name.as_str(), 1));
+            }
+        }
+        let formatted: Vec<String> = counts
+            .into_iter()
+            .map(|(name, count)| {
+                if count > 1 {
+                    format!("{} x{}", name, count)
+                } else {
+                    name.to_string()
+                }
+            })
+            .collect();
+        println!("INVENTORY: {}", formatted.join(", "));
     }
+
     println!("\n-------------------------AREA-------------------------------\nStory:");
     println!("{}", room.description);
     if let Some(m) = &room.monster {
@@ -135,7 +153,7 @@ pub fn render_status(game: &Game) {
             .iter()
             .map(|i| format!("{} ({})", i.name, i.description))
             .collect();
-        println!("Items here: {}\n", item_list.join("; "));
+        println!("Items here:\n{}\n", item_list.join(",\n"));
     }
 
     // Monster presence

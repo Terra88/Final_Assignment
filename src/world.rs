@@ -111,8 +111,8 @@ impl World {
                 exits: armory_exits,
                 items: vec![Item::new(
                     "Templar Greatsword",
-                    "Heavy consecrated steel (+8 DMG).",
-                    ItemKind::Weapon { bonus_dmg: 8 },
+                    "Heavy consecrated steel (+10 DMG).",
+                    ItemKind::Weapon { bonus_dmg: 10 },
                 )],
                 monster: None,
                 locked_by: None,
@@ -138,8 +138,8 @@ impl World {
                     ),
                     Item::new(
                         "Laudanum",
-                        "Calms the mind, reducing Stress by 35.",
-                        ItemKind::Laudanum { stress_relief: 35 },
+                        "Calms the mind, reducing Stress by 35 and healing 10.",
+                        ItemKind::Laudanum { stress_relief: 35, heal: 10 },
                     ),
                     Item::new(
                         "Bandage",

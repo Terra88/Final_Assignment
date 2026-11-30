@@ -44,10 +44,10 @@ impl Monster {
         Self {
             name: "Crimson Count (Boss)".to_string(),
             kind: MonsterKind::Vampire,
-            hp: 110,
-            max_hp: 110,
-            attack: 16,
-            stress_attack: 25,
+            hp: 95,
+            max_hp: 95,
+            attack: 14,
+            stress_attack: 23,
         }
     }
 

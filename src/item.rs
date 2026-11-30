@@ -4,7 +4,7 @@
 pub enum ItemKind {
     Weapon { bonus_dmg: u32},
     Torch { light_restore: u32},
-    Laudanum { stress_relief: u32},
+    Laudanum { stress_relief: u32, heal: u32},
     Bandage { heal: u32},
     Key(String),
 }

@@ -197,16 +197,15 @@ impl Game {
             return;
         }
 
-        if self.player.hp == 0 {
-            self.status = GameStatus::Lost("Your Crusader bled out on the cold stone.".to_string());
-            return;
-        }
-
-        if self.player.stress >= self.player.max_stress {
-            self.status = GameStatus::Lost(
-                "HEART ATTACK! Stress reached 300—your mind shattered under the eldritch horror."
-                    .to_string(),
-            );
+        if !self.player.is_alive() {
+            if self.player.hp == 0 {
+                self.status = GameStatus::Lost("Your Crusader bled out on the cold stone.".to_string());
+            } else {
+                self.status = GameStatus::Lost(
+                    "HEART ATTACK! Stress reached 300—your mind shattered under the eldritch horror."
+                        .to_string(),
+                );
+            }
             return;
         }
 

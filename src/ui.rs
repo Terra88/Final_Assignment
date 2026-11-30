@@ -91,14 +91,15 @@ pub fn render_status(game: &Game) {
         }
     );
     println!(
-        "CRUSADER: HP {}/{} | STRESS {}/{} {} | DMG {}",
-        p.hp,
-        p.max_hp,
-        p.stress,
-        p.max_stress,
-        if p.is_afflicted() { "[AFFLICTED +25% DMG TAKEN]" } else { "" },
-        p.total_damage()
-    );
+    "{}: HP {}/{} | STRESS {}/{} {} | DMG {}",
+    p.name.to_uppercase(),
+    p.hp,
+    p.max_hp,
+    p.stress,
+    p.max_stress,
+    if p.is_afflicted() { "[AFFLICTED +25% DMG TAKEN]" } else { "" },
+    p.total_damage()
+);
 
     if p.inventory.is_empty() {
         println!("INVENTORY: (empty)");

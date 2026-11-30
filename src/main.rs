@@ -2,8 +2,8 @@ mod item;
 mod monster;
 mod player;
 
-//mod world;
-//mod combat;
+mod world;
+mod combat;
 //mod game;
 //mod ui;
 

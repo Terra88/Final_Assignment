@@ -3,25 +3,27 @@
  --- dungeon_crawler ---
 
 
-Gameplay & Mechanics
+Gameplay & Mechanics<br>
 
-Three Interlocking Meters:
+Three Interlocking Meters:<br>
 
-HP (100 max): Reaching 0 HP results in death.
+HP (100 max): Reaching 0 HP results in death.<br>
 
-Stress (300 max): Reaching 100 Stress triggers an Affliction, increasing all incoming damage by +25%. Reaching 300 Stress causes an instant Heart Attack (game over).
+Stress (300 max): Reaching 100 Stress triggers an Affliction, increasing all incoming damage by +25%. Reaching 300 Stress causes an instant Heart Attack (game over).<br>
 
-Torchlight (100 max): Moving between rooms drains 15 Torchlight. Below 50   Torchlight, enemies deal +25% damage and movement increases Stress. At 0 Torchlight (pitch black), Stress penalties escalate rapidly.
+Torchlight (100 max): Moving between rooms drains 15 Torchlight.<br>
+Below 50   Torchlight, enemies deal +25% damage and movement increases Stress.<br>
+At 0 Torchlight (pitch black), Stress penalties escalate rapidly.<br>
 
-Tactical Turn-Based Combat:
+Tactical Turn-Based Combat:<br>
 
- -smite — Full weapon strike against the enemy.
+ -smite — Full weapon strike against the enemy.<br>
 
- -cry — Inspiring Cry: deals 50% weapon damage while reducing your Stress by 15.
+ -cry — Inspiring Cry: deals 50% weapon damage while reducing your Stress by 15.<br>
 
- -guard — Raises your shield to halve incoming physical damage for 1 turn.
+ -guard — Raises your shield to halve incoming physical damage for 1 turn.<br>
 
- -use <item> — Consume a Torch, Laudanum, or Bandage (consumes your turn in combat).
+ -use <item> — Consume a Torch, Laudanum, or Bandage (consumes your turn in combat).<br>
 
  === DARKEST CRYPT ===<br>
 Descend into the ruins, survive the encroaching darkness, and slay the Crimson Count.
